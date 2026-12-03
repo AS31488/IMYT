@@ -891,12 +891,12 @@ function TrailerModal({ movieId, onClose }) {
                     }, void 0, false, {
                         fileName: "[project]/src/components/TrailerModal.jsx",
                         lineNumber: 50,
-                        columnNumber: 11
+                        columnNumber: 21
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/TrailerModal.jsx",
                     lineNumber: 45,
-                    columnNumber: 9
+                    columnNumber: 17
                 }, this),
                 loading || !movie ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "flex h-96 items-center justify-center",
@@ -905,27 +905,28 @@ function TrailerModal({ movieId, onClose }) {
                     }, void 0, false, {
                         fileName: "[project]/src/components/TrailerModal.jsx",
                         lineNumber: 55,
-                        columnNumber: 13
+                        columnNumber: 25
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/TrailerModal.jsx",
                     lineNumber: 54,
-                    columnNumber: 11
+                    columnNumber: 21
                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "max-h-[90vh] overflow-y-auto",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "relative aspect-video w-full bg-black",
                             children: activeVideo ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("iframe", {
-                                src: `https://www.youtube.com/embed/${activeVideo.key}?autoplay=1&rel=0`,
+                                src: `https://www.youtube-nocookie.com/embed/${activeVideo.key}?autoplay=1&rel=0`,
                                 title: activeVideo.name || movie.title,
-                                allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
+                                referrerPolicy: "strict-origin-when-cross-origin",
+                                allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share",
                                 allowFullScreen: true,
                                 className: "h-full w-full border-0"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/TrailerModal.jsx",
                                 lineNumber: 62,
-                                columnNumber: 17
+                                columnNumber: 33
                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "flex h-full w-full flex-col items-center justify-center gap-3 bg-zinc-900 p-6 text-center text-zinc-400",
                                 children: [
@@ -933,27 +934,27 @@ function TrailerModal({ movieId, onClose }) {
                                         className: "h-12 w-12 text-zinc-600"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/TrailerModal.jsx",
-                                        lineNumber: 71,
-                                        columnNumber: 19
+                                        lineNumber: 72,
+                                        columnNumber: 37
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         className: "text-sm sm:text-base",
                                         children: "No playable YouTube trailer indexed on TMDB for this title yet."
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/TrailerModal.jsx",
-                                        lineNumber: 72,
-                                        columnNumber: 19
+                                        lineNumber: 73,
+                                        columnNumber: 37
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/TrailerModal.jsx",
-                                lineNumber: 70,
-                                columnNumber: 17
+                                lineNumber: 71,
+                                columnNumber: 33
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/TrailerModal.jsx",
                             lineNumber: 60,
-                            columnNumber: 13
+                            columnNumber: 25
                         }, this),
                         movie.trailers?.length > 1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "flex gap-2 overflow-x-auto border-b border-zinc-800 bg-zinc-900/70 px-4 py-3 sm:px-6",
@@ -966,7 +967,7 @@ function TrailerModal({ movieId, onClose }) {
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/TrailerModal.jsx",
                                             lineNumber: 92,
-                                            columnNumber: 21
+                                            columnNumber: 41
                                         }, this),
                                         video.type,
                                         ": ",
@@ -974,13 +975,13 @@ function TrailerModal({ movieId, onClose }) {
                                     ]
                                 }, video.id, true, {
                                     fileName: "[project]/src/components/TrailerModal.jsx",
-                                    lineNumber: 83,
-                                    columnNumber: 19
+                                    lineNumber: 84,
+                                    columnNumber: 37
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/src/components/TrailerModal.jsx",
-                            lineNumber: 81,
-                            columnNumber: 15
+                            lineNumber: 82,
+                            columnNumber: 29
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "p-5 sm:p-8",
@@ -996,7 +997,7 @@ function TrailerModal({ movieId, onClose }) {
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/TrailerModal.jsx",
                                                     lineNumber: 103,
-                                                    columnNumber: 19
+                                                    columnNumber: 37
                                                 }, this),
                                                 movie.tagline && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                     className: "mt-1 text-sm italic text-amber-400/90",
@@ -1008,13 +1009,13 @@ function TrailerModal({ movieId, onClose }) {
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/TrailerModal.jsx",
                                                     lineNumber: 107,
-                                                    columnNumber: 21
+                                                    columnNumber: 41
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/TrailerModal.jsx",
                                             lineNumber: 102,
-                                            columnNumber: 17
+                                            columnNumber: 33
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "flex flex-wrap items-center gap-3 text-xs sm:text-sm text-zinc-300",
@@ -1027,14 +1028,14 @@ function TrailerModal({ movieId, onClose }) {
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
                                                             lineNumber: 116,
-                                                            columnNumber: 23
+                                                            columnNumber: 45
                                                         }, this),
                                                         movie.releaseDate
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/TrailerModal.jsx",
                                                     lineNumber: 115,
-                                                    columnNumber: 21
+                                                    columnNumber: 41
                                                 }, this),
                                                 movie.runtime > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     className: "flex items-center gap-1 rounded-full bg-zinc-900 px-3 py-1 border border-zinc-800",
@@ -1044,7 +1045,7 @@ function TrailerModal({ movieId, onClose }) {
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
                                                             lineNumber: 122,
-                                                            columnNumber: 23
+                                                            columnNumber: 45
                                                         }, this),
                                                         movie.runtime,
                                                         " min"
@@ -1052,7 +1053,7 @@ function TrailerModal({ movieId, onClose }) {
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/TrailerModal.jsx",
                                                     lineNumber: 121,
-                                                    columnNumber: 21
+                                                    columnNumber: 41
                                                 }, this),
                                                 movie.voteAverage > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     className: "flex items-center gap-1 rounded-full bg-zinc-900 px-3 py-1 border border-zinc-800 font-semibold text-amber-400",
@@ -1062,26 +1063,26 @@ function TrailerModal({ movieId, onClose }) {
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
                                                             lineNumber: 128,
-                                                            columnNumber: 23
+                                                            columnNumber: 45
                                                         }, this),
                                                         movie.voteAverage.toFixed(1)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/TrailerModal.jsx",
                                                     lineNumber: 127,
-                                                    columnNumber: 21
+                                                    columnNumber: 41
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/TrailerModal.jsx",
                                             lineNumber: 113,
-                                            columnNumber: 17
+                                            columnNumber: 33
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/TrailerModal.jsx",
                                     lineNumber: 101,
-                                    columnNumber: 15
+                                    columnNumber: 29
                                 }, this),
                                 movie.genres?.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "mt-3 flex flex-wrap gap-2",
@@ -1091,12 +1092,12 @@ function TrailerModal({ movieId, onClose }) {
                                         }, g.id, false, {
                                             fileName: "[project]/src/components/TrailerModal.jsx",
                                             lineNumber: 139,
-                                            columnNumber: 21
+                                            columnNumber: 41
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/TrailerModal.jsx",
                                     lineNumber: 137,
-                                    columnNumber: 17
+                                    columnNumber: 33
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     className: "mt-4 text-sm leading-relaxed text-zinc-300 sm:text-base",
@@ -1104,7 +1105,7 @@ function TrailerModal({ movieId, onClose }) {
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/TrailerModal.jsx",
                                     lineNumber: 149,
-                                    columnNumber: 15
+                                    columnNumber: 29
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "mt-8 border-t border-zinc-800 pt-6",
@@ -1120,8 +1121,8 @@ function TrailerModal({ movieId, onClose }) {
                                                             className: "h-4 w-4"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
-                                                            lineNumber: 164,
-                                                            columnNumber: 21
+                                                            lineNumber: 163,
+                                                            columnNumber: 41
                                                         }, this),
                                                         "Cast (",
                                                         movie.cast?.length || 0,
@@ -1130,7 +1131,7 @@ function TrailerModal({ movieId, onClose }) {
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/TrailerModal.jsx",
                                                     lineNumber: 156,
-                                                    columnNumber: 19
+                                                    columnNumber: 37
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                     onClick: ()=>setActiveTab('crew'),
@@ -1140,8 +1141,8 @@ function TrailerModal({ movieId, onClose }) {
                                                             className: "h-4 w-4"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
-                                                            lineNumber: 175,
-                                                            columnNumber: 21
+                                                            lineNumber: 173,
+                                                            columnNumber: 41
                                                         }, this),
                                                         "Crew (",
                                                         movie.crew?.length || 0,
@@ -1149,14 +1150,14 @@ function TrailerModal({ movieId, onClose }) {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/TrailerModal.jsx",
-                                                    lineNumber: 167,
-                                                    columnNumber: 19
+                                                    lineNumber: 166,
+                                                    columnNumber: 37
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/TrailerModal.jsx",
                                             lineNumber: 155,
-                                            columnNumber: 17
+                                            columnNumber: 33
                                         }, this),
                                         activeTab === 'cast' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-6",
@@ -1169,15 +1170,15 @@ function TrailerModal({ movieId, onClose }) {
                                                             className: "aspect-[3/4] w-full object-cover"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
-                                                            lineNumber: 189,
-                                                            columnNumber: 29
+                                                            lineNumber: 187,
+                                                            columnNumber: 57
                                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             className: "flex aspect-[3/4] w-full items-center justify-center bg-zinc-800 text-lg font-bold text-zinc-500",
                                                             children: person.name.charAt(0)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
-                                                            lineNumber: 195,
-                                                            columnNumber: 29
+                                                            lineNumber: 193,
+                                                            columnNumber: 57
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             className: "p-2.5",
@@ -1187,40 +1188,40 @@ function TrailerModal({ movieId, onClose }) {
                                                                     children: person.name
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/TrailerModal.jsx",
-                                                                    lineNumber: 200,
-                                                                    columnNumber: 29
+                                                                    lineNumber: 198,
+                                                                    columnNumber: 57
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                     className: "line-clamp-1 text-[11px] text-zinc-400",
                                                                     children: person.character || 'Cast'
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/TrailerModal.jsx",
-                                                                    lineNumber: 203,
-                                                                    columnNumber: 29
+                                                                    lineNumber: 201,
+                                                                    columnNumber: 57
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
-                                                            lineNumber: 199,
-                                                            columnNumber: 27
+                                                            lineNumber: 197,
+                                                            columnNumber: 53
                                                         }, this)
                                                     ]
                                                 }, `${person.id}-${person.character}`, true, {
                                                     fileName: "[project]/src/components/TrailerModal.jsx",
-                                                    lineNumber: 184,
-                                                    columnNumber: 25
+                                                    lineNumber: 182,
+                                                    columnNumber: 49
                                                 }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 className: "col-span-full text-sm text-zinc-500",
                                                 children: "No cast information listed."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/TrailerModal.jsx",
-                                                lineNumber: 210,
-                                                columnNumber: 23
+                                                lineNumber: 208,
+                                                columnNumber: 45
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/TrailerModal.jsx",
-                                            lineNumber: 181,
-                                            columnNumber: 19
+                                            lineNumber: 179,
+                                            columnNumber: 37
                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3",
                                             children: movie.crew?.length > 0 ? movie.crew.map((member)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1232,15 +1233,15 @@ function TrailerModal({ movieId, onClose }) {
                                                             className: "h-12 w-12 rounded-full object-cover"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
-                                                            lineNumber: 224,
-                                                            columnNumber: 29
+                                                            lineNumber: 222,
+                                                            columnNumber: 57
                                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             className: "flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-zinc-800 text-sm font-bold text-zinc-400",
                                                             children: member.name.charAt(0)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
-                                                            lineNumber: 230,
-                                                            columnNumber: 29
+                                                            lineNumber: 228,
+                                                            columnNumber: 57
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             children: [
@@ -1249,69 +1250,69 @@ function TrailerModal({ movieId, onClose }) {
                                                                     children: member.name
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/TrailerModal.jsx",
-                                                                    lineNumber: 235,
-                                                                    columnNumber: 29
+                                                                    lineNumber: 233,
+                                                                    columnNumber: 57
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                     className: "text-xs text-amber-400/90",
                                                                     children: member.job
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/TrailerModal.jsx",
-                                                                    lineNumber: 238,
-                                                                    columnNumber: 29
+                                                                    lineNumber: 236,
+                                                                    columnNumber: 57
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/TrailerModal.jsx",
-                                                            lineNumber: 234,
-                                                            columnNumber: 27
+                                                            lineNumber: 232,
+                                                            columnNumber: 53
                                                         }, this)
                                                     ]
                                                 }, member.creditId, true, {
                                                     fileName: "[project]/src/components/TrailerModal.jsx",
-                                                    lineNumber: 219,
-                                                    columnNumber: 25
+                                                    lineNumber: 217,
+                                                    columnNumber: 49
                                                 }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 className: "col-span-full text-sm text-zinc-500",
                                                 children: "No crew information listed."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/TrailerModal.jsx",
-                                                lineNumber: 243,
-                                                columnNumber: 23
+                                                lineNumber: 241,
+                                                columnNumber: 45
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/TrailerModal.jsx",
-                                            lineNumber: 216,
-                                            columnNumber: 19
+                                            lineNumber: 214,
+                                            columnNumber: 37
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/TrailerModal.jsx",
                                     lineNumber: 154,
-                                    columnNumber: 15
+                                    columnNumber: 29
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/TrailerModal.jsx",
                             lineNumber: 100,
-                            columnNumber: 13
+                            columnNumber: 25
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/TrailerModal.jsx",
                     lineNumber: 58,
-                    columnNumber: 11
+                    columnNumber: 21
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/TrailerModal.jsx",
             lineNumber: 40,
-            columnNumber: 7
+            columnNumber: 13
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/TrailerModal.jsx",
         lineNumber: 36,
-        columnNumber: 5
+        columnNumber: 9
     }, this);
 }
 _s(TrailerModal, "JhUKUpq+u5lALVansJeuS0MYGI4=");

@@ -3,3 +3,8 @@
 {"timestamp":"00:00:00.913","source":"Server","level":"LOG","message":"✓ Generated upgrade instructions in AGENTS.md. Set `experimental.agentUpgrade: false` in next.config to disable."}
 {"timestamp":"00:00:10.248","source":"Server","level":"LOG","message":"○ Compiling / ..."}
 {"timestamp":"00:00:13.244","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:55:17.581","source":"Server","level":"LOG","message":"✓ Compiled in 334ms"}
+{"timestamp":"00:55:29.017","source":"Server","level":"LOG","message":"✓ Compiled in 132ms"}
+{"timestamp":"00:56:13.234","source":"Server","level":"LOG","message":"✓ Compiled in 48ms"}
+{"timestamp":"00:56:19.085","source":"Server","level":"LOG","message":"✓ Compiled in 22ms"}
+{"timestamp":"00:56:45.916","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
